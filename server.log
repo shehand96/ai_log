@@ -1,0 +1,7 @@
+2026-05-10 10:00:01 INFO User login successful
+2026-05-10 10:01:22 ERROR Database connection timeout
+2026-05-10 10:02:10 WARNING High memory usage detected
+2026-05-10 10:03:44 INFO File uploaded
+2026-05-10 10:05:15 ERROR API request failed
+2026-05-10 10:06:11 INFO User logout
+2026-05-10 10:07:55 ERROR Disk almost full
